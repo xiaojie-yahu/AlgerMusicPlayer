@@ -106,7 +106,7 @@
     "vite-plugin-vue-devtools": "7.7.2",
     "vue": "^3.5.13",
     "vue-eslint-parser": "^10.2.0",
-    "vue-router": "^4.5.0",
+    "vue-router": "^5.0.2",
     "vue-tsc": "^2.0.22"
   },
   "build": {
